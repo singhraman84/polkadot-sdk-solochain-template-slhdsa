@@ -1,0 +1,7 @@
+[package]
+name = "sign_bench"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sp-core = { git = "https://github.com/singhraman84/polkadot-sdk-slhdsa.git", branch = "main", default-features = false }
