@@ -119,9 +119,6 @@ Also, because we have made changes in sp-core, we will need to tell the UI how t
       "Sr25519": "[u8;64]",
       "Ecdsa": "[u8;65]",
       "Eth": "[u8;65]",
-      "Dilithium": "DilithiumMultiSig",
-      "Falcon512": "Falcon512MultiSig",
-      "Falcon1024": "Falcon1024MultiSig",
       "SlhDsaSha2128s": "SlhDsaSha2128sMultiSig",
       "SlhDsaSha2128f": "SlhDsaSha2128fMultiSig",
       "SlhDsaSha2192s": "SlhDsaSha2192sMultiSig",
@@ -135,18 +132,6 @@ Also, because we have made changes in sp-core, we will need to tell the UI how t
       "SlhDsaShake256s": "SlhDsaShake256sMultiSig",
       "SlhDsaShake256f": "SlhDsaShake256fMultiSig"
     }
-  },
-  "DilithiumMultiSig": {
-    "signature": "Vec<u8>",
-    "public": "Vec<u8>"
-  },
-  "Falcon512MultiSig": {
-    "signature": "[u8;809]",
-    "public": "[u8;897]"
-  },
-  "Falcon1024MultiSig": {
-    "signature": "[u8;1577]",
-    "public": "[u8;1793]"
   },
   "SlhDsaSha2128sMultiSig":  { "signature": "[u8;7856]",  "public": "[u8;32]" },
   "SlhDsaSha2128fMultiSig":  { "signature": "[u8;17088]", "public": "[u8;32]" },
