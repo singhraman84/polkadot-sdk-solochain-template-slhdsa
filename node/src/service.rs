@@ -253,7 +253,7 @@ pub fn new_full<
 		tracing_execute_block: None,
 	})?;
 
-	
+	/* This block is normal AURA block generation mechanism. Comenting out to enable manual instant sealing block generation
 	if role.is_authority() {
 		let proposer_factory = sc_basic_authorship::ProposerFactory::new(
 			task_manager.spawn_handle(),
@@ -301,7 +301,8 @@ pub fn new_full<
 			.spawn_essential_handle()
 			.spawn_blocking("aura", Some("block-authoring"), aura);
 	}
-
+*/
+	// This code-block is manual sealing instant block generation
 	if role.is_authority() {
 		let proposer = sc_basic_authorship::ProposerFactory::new(
 			task_manager.spawn_handle(),
