@@ -64,7 +64,7 @@ This version enables instant block inclusion.
 
 Each transaction immediately produces a block. This removes the block production delay and allows measuring pure runtime and cryptographic costs without consensus latency.
 
-- Checkout to the "slhdsa-instant" branch.
+- Checkout/Switch to the "slhdsa-instant" branch.
 - Build the node: bcargo build --release
 - Run with:
 
